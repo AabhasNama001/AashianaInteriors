@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+:root{
+    --primary-color:#974506;
+    --secondary-color:#905426;
+    --tertiary-color: rgb(236, 209, 178);
+    --tertiary-color-dark: rgb(200, 124, 37);
+    --quaternary-color: brown;
+}
